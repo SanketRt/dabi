@@ -4,9 +4,7 @@ An advanced reinforcement learning project that implements and compares two deep
 
 ## See It In Action
 
-![DQN Agent vs Random Agent](assets/dqn_vs_random.gif)
-
-*Watch our trained DQN agent (Player 1) compete against a random agent (Player 2).*
+**Write-up:** [sanketr.com/projects/dots-and-boxes](https://sanketr.com/projects/dots-and-boxes/)
 
 ---
 
